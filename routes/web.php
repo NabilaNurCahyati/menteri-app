@@ -9,3 +9,7 @@ Route::get('/', function () {
 })->name('landing');
 
 Route::resource('menteri', MenteriController::class)->except('show');
+
+Route::get('/health', function () {
+    return response('OK', 200);
+});
